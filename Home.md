@@ -1,1 +1,30 @@
-Welcome to the RulZ-WoW-Forever-Addons wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/speedyrulz/RulZ-WoW-Forever-Addons/main/src/renderer/src/assets/logo.png" alt="RulZ" width="360">
+</p>
+
+# RulZ WoW Forever Addons
+
+Addons for World of Warcraft: Forever, with a black-and-red Windows installer that finds your game and installs an addon in one click.
+
+**[Download the latest installer](https://github.com/speedyrulz/RulZ-WoW-Forever-Addons/releases/latest)**
+
+## Addons
+
+| Addon | What it does |
+| --- | --- |
+| [RulZ Level Up Tracker](RulZ-Level-Up-Tracker) | Estimates the time to your next level from the rate you earn XP, and tracks hunter pets too |
+
+## Quick start
+
+1. Download `RulZ-WoW-Forever-Addons-Installer-<version>.exe` from the [latest release](https://github.com/speedyrulz/RulZ-WoW-Forever-Addons/releases/latest) and run it.
+2. Check that it found your WoW Forever folder.
+3. Press **Install** on the addon you want.
+4. If WoW is open, close it fully and start it again.
+
+## In this wiki
+
+- [Installer](Installer): finding your game, installing, updating and uninstalling
+- [RulZ Level Up Tracker](RulZ-Level-Up-Tracker): the panel, commands and hunter pets
+- [How the Estimates Work](How-the-Estimates-Work): where the numbers come from
+- [Troubleshooting](Troubleshooting): fixes for common problems
+- [Developer Guide](Developer-Guide): running from source, adding an addon and publishing releases
