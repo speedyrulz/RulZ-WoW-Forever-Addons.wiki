@@ -11,6 +11,7 @@
 
 - [RulZ Level Up Tracker](RulZ-Level-Up-Tracker)
 - [How the Estimates Work](How-the-Estimates-Work)
+- [RulZ Equipment Tracker](RulZ-Equipment-Tracker)
 
 **Development**
 
