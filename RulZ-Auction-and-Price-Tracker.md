@@ -7,6 +7,8 @@ Records auction house prices and shows them on item tooltips.
 Open the auction house and press **RulZ Scan** at the top of its window, or type `/rulzah scan`. A full scan reads every auction and saves the prices.
 
 - The game allows a full scan about once every 15 minutes. The button shows the time left.
+- If it can't scan when you press it, the reason appears in chat. The button is gray only while a scan is running.
+- Receiving the list can take a minute or more on a busy realm.
 - Keep the auction house open until the scan has finished reading. Closing it earlier stops the scan and saves nothing.
 - Auctions with only a bid and no buyout are left out.
 
@@ -41,6 +43,7 @@ Prices are kept per realm and faction, and shared by all your characters there. 
 | --- | --- |
 | `/rulzah` | Show or hide the window |
 | `/rulzah scan` | Start a full scan (the auction house must be open) |
+| `/rulzah status` | Show in chat what scanning depends on: whether the auction house counts as open, the realm and the time until the next scan |
 | `/rulzah minimap` | Show or hide the minimap button (`/rulzah minimap show` or `hide` to choose) |
 | `/rulzah reset` | Move the window back to its starting place |
 | `/rulzah config` | Open the settings page |
