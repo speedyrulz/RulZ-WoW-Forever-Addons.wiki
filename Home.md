@@ -14,6 +14,7 @@ Addons for World of Warcraft: Forever, with a black-and-red Windows installer th
 | --- | --- |
 | [RulZ Level Up Tracker](RulZ-Level-Up-Tracker) | Estimates the time to your next level from the rate you earn XP, and tracks hunter pets too |
 | [RulZ Equipment Tracker](RulZ-Equipment-Tracker) | Shows the item level, required level and stats in every gear slot, and marks the slots to upgrade next |
+| [RulZ Auction and Price Tracker](RulZ-Auction-and-Price-Tracker) | Scans the auction house and shows lowest, market and vendor prices on item tooltips |
 
 ## Quick start
 
@@ -28,5 +29,6 @@ Addons for World of Warcraft: Forever, with a black-and-red Windows installer th
 - [RulZ Level Up Tracker](RulZ-Level-Up-Tracker): the panel, commands and hunter pets
 - [How the Estimates Work](How-the-Estimates-Work): where the numbers come from
 - [RulZ Equipment Tracker](RulZ-Equipment-Tracker): the gear window, upgrade marks and commands
+- [RulZ Auction and Price Tracker](RulZ-Auction-and-Price-Tracker): scanning, tooltip prices, the price window and commands
 - [Troubleshooting](Troubleshooting): fixes for common problems
 - [Developer Guide](Developer-Guide): running from source, adding an addon and publishing releases
