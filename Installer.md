@@ -55,7 +55,7 @@ Downloading a newer installer also works, and gives you whatever addon versions 
 
 If you can't use the installer:
 
-1. Download the repo's source from its [GitHub page](https://github.com/speedyrulz/RulZ-WoW-Forever-Addons) (**Code > Download ZIP**) and unpack it.
-2. Copy the addon's folder from `addons` into `World of Warcraft\_forever_\Interface\AddOns`.
+1. Download the addon's zip, such as `RulZLevelUpTracker-<version>.zip`, from the [latest release](https://github.com/speedyrulz/RulZ-WoW-Forever-Addons/releases/latest). Each addon has its own zip, and the addon's folder is at the top of it.
+2. Unzip it into `World of Warcraft\_forever_\Interface\AddOns`.
 3. Keep the folder's name as it is, such as `RulZLevelUpTracker`.
 4. Close WoW fully and start it again.

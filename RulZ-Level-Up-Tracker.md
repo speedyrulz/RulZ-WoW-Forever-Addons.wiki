@@ -14,7 +14,7 @@ The top of the panel shows the time to your next level and the clock time you sh
 | **Rested XP** | Your remaining rested XP |
 | **Kills left** | Same-level kills to level, if you only killed mobs |
 | **Quests left** | Same-level quests to level, if you only did quests |
-| **Time to max** | Estimated play time to the level cap, or `-` when there isn't enough data. Gone at max level |
+| **Time to max** | Estimated play time to the level cap, or `-` when there isn't enough data. Shows `-` at max level |
 
 The kills and quests rows are either/or. You'll usually do a mix, so your real count falls between the two. They come from your level, so they don't change with the selected mode.
 
@@ -35,7 +35,7 @@ Tracking is saved separately for each character.
 
 ## Pace
 
-Once you have finished at least 2 levels with full tracking, the addon compares your current XP rate with your last 5 finished levels, up to the most recent. It adjusts for level, because XP per hour normally rises as you level. That way a rising rate isn't counted as getting faster.
+Once you have finished at least 2 levels with full tracking, the addon compares your current XP rate with up to your last 5 fully tracked levels. It adjusts for level, because XP per hour normally rises as you level. That way a rising rate isn't counted as getting faster.
 
 - The percentage beside **XP per hour** is green when you're faster and red when you're slower.
 - Type `/rulz pace` to print it in chat.

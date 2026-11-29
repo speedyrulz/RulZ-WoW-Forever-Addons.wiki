@@ -43,7 +43,7 @@ Quest XP comes from a built-in table for levels 1 to 59, using the values on the
 
 ## Pace
 
-Pace compares your XP rate with your last 5 finished levels (at least 2, and none that were only partly tracked). Each rate is divided by what a same-level kill pays at that level first, so the usual rise in XP per hour as you level doesn't count as getting faster.
+Pace compares your XP rate with up to your last 5 fully tracked levels (at least 2; levels that were only partly tracked are left out). Each rate is divided by what a same-level kill pays at that level first, so the usual rise in XP per hour as you level doesn't count as getting faster.
 
 ## XP by source
 

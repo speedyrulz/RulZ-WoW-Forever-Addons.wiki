@@ -28,9 +28,9 @@ The installer couldn't reach GitHub or the update list was not valid. Nothing is
 
 The `WTF` folder only exists after you have started WoW once.
 
-### Launch WoW does nothing
+### Launch WoW says it couldn't find Wow.exe
 
-The selected folder needs a `Wow.exe`. Press **Change folder** and pick your Forever install.
+The selected folder has no `Wow.exe`. Press **Change folder** and pick your Forever install.
 
 ## All addons
 
@@ -101,7 +101,7 @@ Prices are saved only for items you have scanned or browsed on this realm and fa
 
 ### My price alert never fires
 
-Alerts only check prices as they are recorded, so they need a scan or some browsing. An alert fires once when the price is below your amount, then again only after the price has been back at or above it. Type `/rulzah alerts` to check the alert is set.
+Alerts only check prices as they are recorded, so they need a scan or some browsing. An alert fires once when the price is below your amount, then again only after the price has been back at or above it. If the saved lowest price is already below the amount when you set the alert, it stays quiet until the price goes back up and drops again. Type `/rulzah alerts` to check the alert is set.
 
 ### Bag value is short
 

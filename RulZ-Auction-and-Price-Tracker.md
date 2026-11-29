@@ -42,7 +42,7 @@ Type in the search box to filter the saved items, and click a column heading to 
 
 Click an item to see its lowest price on each of the last 30 days; hover over a bar for that day's prices. Under the chart you also see the item's vendor price and how many times the market price is above it, and any price alert you've set.
 
-The **Bags** and **Export** buttons in the window run `/rulzah bags` and `/rulzah export`.
+The **Bags** button in the window does the same as `/rulzah bags`. The **Export** button does the same as `/rulzah export`, except that it only includes the items matching the search box.
 
 Press `Esc` or the close button to hide it. Drag the window to move it; it remembers where you left it.
 
@@ -65,7 +65,7 @@ To put an item link in the command, shift-click the item in your bags or chat wh
 
 ## Exporting prices
 
-`/rulzah export` opens a window with the saved prices for this realm as CSV text. Press `Ctrl+C` to copy it, then paste it into a spreadsheet or a file. It follows the window's search and sort, and holds at most 3,000 items. The columns are `item_id`, `key`, `name`, `lowest_copper`, `market_copper`, `quantity` and `last_seen_unix`.
+`/rulzah export` opens a window with the saved prices for this realm as CSV text. Press `Ctrl+C` to copy it, then paste it into a spreadsheet or a file. It uses the window's sort and includes every saved item, and holds at most 3,000. The **Export** button in the window includes only the items matching its search box. The columns are `item_id`, `key`, `name`, `lowest_copper`, `market_copper`, `quantity` and `last_seen_unix`.
 
 ## What is saved
 
