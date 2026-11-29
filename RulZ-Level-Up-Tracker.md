@@ -8,16 +8,17 @@ The top of the panel shows the time to your next level and the clock time you sh
 
 | Row | Shows |
 | --- | --- |
-| **XP per hour** | Your XP rate for the selected mode |
+| **XP per hour** | Your XP rate for the selected mode, with a green or red percentage beside it once it can be compared with your past levels (see [Pace](#pace)) |
 | **XP earned** | XP earned in the selected mode |
 | **Time tracked** | Play time counted in the selected mode. Shows `(AFK)` while paused |
 | **Rested XP** | Your remaining rested XP |
 | **Kills left** | Same-level kills to level, if you only killed mobs |
 | **Quests left** | Same-level quests to level, if you only did quests |
+| **Time to max** | Estimated play time to the level cap, or `-` when there isn't enough data. Gone at max level |
 
 The kills and quests rows are either/or. You'll usually do a mix, so your real count falls between the two. They come from your level, so they don't change with the selected mode.
 
-For the first minute, the estimate shows `Gathering data`. At max level, the panel shows `Max level`.
+Until about a minute of play is tracked, the estimate shows `Gathering data`. At max level, the panel shows `Max level`.
 
 ## Tracking modes
 
@@ -31,6 +32,21 @@ The buttons along the bottom choose which XP the estimate is based on.
 | **All Time** | Everything since the addon was installed on this character |
 
 Tracking is saved separately for each character.
+
+## Pace
+
+Once you have finished at least 2 levels with full tracking, the addon compares your current XP rate with your last 5 finished levels, up to the most recent. It adjusts for level, because XP per hour normally rises as you level. That way a rising rate isn't counted as getting faster.
+
+- The percentage beside **XP per hour** is green when you're faster and red when you're slower.
+- Type `/rulz pace` to print it in chat.
+
+## Time to max
+
+**Time to max** adds up the XP of every level to the cap and estimates the play time it needs at your current pace. It allows for each level paying more per kill than the last. It is a rough figure: it assumes you keep playing the same way and leaves out rested XP. Type `/rulz max` to print it in chat.
+
+## XP by source
+
+`/rulz sources` splits the XP of the selected mode into **Kills and other**, **Quests** and **Exploration**, with the share and the XP per hour of each.
 
 ## Hunter pets
 
@@ -74,6 +90,9 @@ Drag the panel to move it.
 | `/rulz` | Show or hide the panel |
 | `/rulz hour`, `/rulz session`, `/rulz level`, `/rulz alltime` | Choose a tracking mode |
 | `/rulz history` | Show the time spent on your last 20 levels |
+| `/rulz max` | Show the estimated play time to the level cap |
+| `/rulz pace` | Compare your pace with your last finished levels |
+| `/rulz sources` | Show your XP by source: kills, quests and exploration |
 | `/rulz compact` | Turn compact mode on or off |
 | `/rulz lock` | Lock or unlock the panel's position |
 | `/rulz scale 70-150` | Set the panel's size, such as `/rulz scale 90` |

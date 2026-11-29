@@ -37,6 +37,18 @@ Quest XP comes from a built-in table for levels 1 to 59, using the values on the
 
 **Kills left** and **Quests left** are typical figures, shown with a `~`. Mobs above your level pay more. Mobs below your level pay less, and quests pay less once you're six or more levels above them.
 
+## Time to max
+
+**Time to max** starts with the time to your next level. For each later level it takes that level's XP and divides it by your pace, scaled by how much more a same-level kill pays there. So later levels aren't assumed to be earned at today's XP per hour. It leaves out rested XP and assumes you keep playing the same way, so treat it as a rough guide.
+
+## Pace
+
+Pace compares your XP rate with your last 5 finished levels (at least 2, and none that were only partly tracked). Each rate is divided by what a same-level kill pays at that level first, so the usual rise in XP per hour as you level doesn't count as getting faster.
+
+## XP by source
+
+Kills, quests and exploration are told apart by the game's own XP messages. Anything that isn't a quest or exploration, such as kills, counts as **Kills and other**.
+
 ## Pet estimates
 
 A pet's estimate uses the XP it still needs and its own rate in the selected mode. It uses the same 60-second minimum. Rested XP doesn't apply.
